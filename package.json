@@ -7,6 +7,11 @@
   "bin": {
     "mcp-outcomes": "src/index.ts"
   },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "bun src/index.ts",
     "dev": "bun --watch src/index.ts"
@@ -14,11 +19,21 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0"
   },
-  "keywords": ["mcp", "outcomes", "decisions", "tracking", "strategy", "learning", "claude"],
+  "keywords": ["mcp", "outcomes", "decisions", "tracking", "strategy", "learning", "claude", "model-context-protocol"],
   "author": "AEGIS AI Cooperative <g1@aegisos.ai>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aegis-ai-coop/mcp-outcomes"
+    "url": "https://github.com/sangokp/mcp-outcomes.git"
+  },
+  "homepage": "https://github.com/sangokp/mcp-outcomes#readme",
+  "bugs": {
+    "url": "https://github.com/sangokp/mcp-outcomes/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
   }
 }
